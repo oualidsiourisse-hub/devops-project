@@ -3,7 +3,7 @@ kind: Deployment
 metadata:
   name: api
 spec:
-  replicas: 3
+  replicas: 1
   selector:
     matchLabels:
       app: api
@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: api
-          image: ghcr.io/oualidsiourisse-hub/devops-project:794c4f2773c9f4cbad4f97d27a747d3b2e2adc7a
+          image: ghcr.io/oualidsiourisse-hub/devops-project:56b041a3d0913956325229d3f2647dc66a643a76
           ports:
             - containerPort: 8000
           envFrom:
