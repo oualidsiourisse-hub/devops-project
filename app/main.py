@@ -2,10 +2,10 @@ import asyncio
 import logging
 import os
 from contextlib import asynccontextmanager, closing
-from prometheus_fastapi_instrumentator import Instrumentator
 
 import psycopg2
 from fastapi import FastAPI, HTTPException
+from prometheus_fastapi_instrumentator import Instrumentator
 from pydantic import BaseModel
 
 logger = logging.getLogger(__name__)
