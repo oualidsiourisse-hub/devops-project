@@ -14,6 +14,16 @@ spec:
         grafana:
           service:
           adminPassword: "admin"
+        alertmanager:
+          enabled: false
+        prometheus:
+          prometheusSpec:
+            retention: 6h
+            resources:
+              requests:
+                memory: 400Mi
+              limits:
+                memory: 800Mi
   destination:
     server: https://kubernetes.default.svc
     namespace: monitoring
