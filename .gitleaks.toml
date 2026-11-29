@@ -1,0 +1,5 @@
+[allowlist]
+description = "Sealed Secrets : valeurs chiffrées, pas des secrets"
+paths = [
+  '''gitops/overlays/.*/db-sealedsecret\.yaml''',
+]
