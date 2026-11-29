@@ -6,3 +6,4 @@ resources:
   - postgres.yaml
   - api-servicemonitor.yaml
   - api-alert.yaml
+  - api-hpa.yaml
