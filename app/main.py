@@ -41,7 +41,7 @@ def init_db():
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
-    max_attempts = 10
+    max_attempts = 30
     for attempt in range(1, max_attempts + 1):
         try:
             init_db()
