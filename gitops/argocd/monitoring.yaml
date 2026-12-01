@@ -12,13 +12,16 @@ spec:
     helm:
       valuesObject:
         grafana:
-          service:
           adminPassword: "admin"
+          enabled: false
         alertmanager:
+          enabled: false
+        nodeExporter:
           enabled: false
         prometheus:
           prometheusSpec:
             retention: 6h
+            scrapeInterval: 60s
             resources:
               requests:
                 memory: 400Mi
