@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: api
-          image: ghcr.io/oualidsiourisse-hub/devops-project:56b041a3d0913956325229d3f2647dc66a643a76
+          image: ghcr.io/oualidsiourisse-hub/devops-project:52fcde53edd552c9b37f4858c91e0ecc280fc25d
           ports:
             - containerPort: 8000
           envFrom:
